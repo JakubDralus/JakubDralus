@@ -1,1 +1,1 @@
-I study **Computer Science** at **Cracow's University of Technology**
+I studied **Computer Science** at **Cracow's University of Technology**
